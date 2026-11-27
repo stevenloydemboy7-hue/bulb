@@ -1,0 +1,103 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    overflow: hidden;
+    background: #000;
+}
+
+.bg-bulb {
+    width: 100%;
+    height: 100%;
+}
+
+.bulb_off {
+    display: block; /* removes the little gap under the image */
+    object-fit: cover;
+    object-position: 25% 50%; /* keep the bulb in view on narrow screens */
+    width: 100%;
+    height: 100vh;
+}
+
+.switch {
+    position: absolute;
+    bottom: 50px;
+    right: 50px;
+    width: 150px;
+    height: 150px;
+    background: linear-gradient(#eee, #ccc, #eee);
+    border: 2px solid black;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 20px 30px -10px gray;
+}
+
+.switch .btn {
+    position: relative;
+    width: 50px;
+    height: 80px;
+    background: linear-gradient(#777, #fff, #777);
+    border-radius: 5px;
+    border: 2px solid #000;
+    cursor: pointer;
+}
+
+.switch .btn::before {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 85%;
+    background: linear-gradient(#fff, #fff);
+    border-radius: 4px;
+    transition: bottom 0.2s;
+}
+
+.on .switch .btn::before {
+    bottom: 15%;
+}
+
+#audio {
+    display: none;
+}
+
+span {
+    position: absolute;
+}
+
+.bulb_off_status {
+    bottom: 10px;
+}
+
+.bulb_on_status {
+    top: 10px;
+}
+
+/* jump scare video, hidden until it plays */
+.scare {
+    position: fixed;
+    inset: 0;
+    z-index: 10;
+    background: #000;
+    display: none;
+}
+
+.scare.show {
+    display: block;
+}
+
+.scare video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}

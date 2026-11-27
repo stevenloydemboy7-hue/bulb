@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Light Bulb</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="bg-bulb">
+    <img id="bulb_img" src="images/bulb_off.png" class="bulb_off" alt="">
+</div>
+
+<div class="switch">
+    <div class="btn"></div>
+    <span class="bulb_on_status">ON</span>
+    <span class="bulb_off_status">OFF</span>
+</div>
+
+<div class="scare">
+    <video id="scare_vid" src="video/scare.mp4" preload="auto" playsinline></video>
+</div>
+
+<audio src="audio/button.wav" id="audio"></audio>
+<audio src="audio/light-hum.wav" id="light-hum" loop></audio>
+<audio src="audio/flicker.wav" id="flicker"></audio>
+<audio src="audio/scare.wav" id="scare_snd"></audio>
+
+<script src="js/script.js"></script>
+</body>
+</html>
